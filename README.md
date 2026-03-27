@@ -67,15 +67,8 @@ go run main.go
 ## 📸 Example
 
 ```
-==== NUMBER GUESSING GAME ====
-Guess a number between 1 and 100
-Enter your guess: 50
-Too high! Try again.
-Enter your guess: 25
-Too low! Try again.
-Enter your guess: 32
-🎉 Correct! You guessed it in 3 attempts.
-```
+<img width="1179" height="738" alt="image" src="https://github.com/user-attachments/assets/c26e42e3-8bdd-41ca-a478-52585d393dc3" />
+
 
 ---
 
